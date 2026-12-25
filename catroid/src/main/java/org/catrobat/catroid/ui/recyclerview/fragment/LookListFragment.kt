@@ -273,6 +273,7 @@ class LookListFragment : RecyclerViewFragment<LookData?>() {
             true
         }
         popupMenu.menu.findItem(R.id.backpack).setTitle(R.string.pack)
+        addSplitOption(popupMenu.menu, requireContext(), item) { adapter.add(it) }
         popupMenu.show()
     }
 }
